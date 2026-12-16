@@ -1,0 +1,6 @@
+# Optional heavy ML stack. When installed, DocuMind automatically uses
+# SentenceTransformers embeddings + ChromaDB instead of the labeled fallbacks.
+-r requirements.txt
+sentence-transformers>=2.7
+chromadb>=0.5
+google-genai>=0.3

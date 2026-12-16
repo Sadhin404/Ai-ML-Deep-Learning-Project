@@ -1,0 +1,10 @@
+{
+  "name": "Sample evaluation dataset (synthetic)",
+  "note": "Synthetic sample for pipeline testing only. Questions refer to a 3-page sample breast-ultrasound thesis PDF (introduction p.1, methodology p.2, results p.3). Not real-world research evidence.",
+  "questions": [
+    {"question": "What is the objective of this research?", "reference_answer": "To classify breast ultrasound images into benign, malignant, and normal categories.", "expected_document": "breast_ultrasound_thesis.pdf", "expected_pages": [1], "relevant_evidence": "objective of this research is to classify breast ultrasound images"},
+    {"question": "Which optimizer was used for training?", "reference_answer": "The AdamW optimizer with cross entropy loss for fifty epochs.", "expected_document": "breast_ultrasound_thesis.pdf", "expected_pages": [2], "relevant_evidence": "trained for fifty epochs using the AdamW optimizer"},
+    {"question": "What accuracy did the EfficientNet-B3 ensemble achieve?", "reference_answer": "96.58 percent accuracy on the test set.", "expected_document": "breast_ultrasound_thesis.pdf", "expected_pages": [3], "relevant_evidence": "achieved an accuracy of 96.58 percent"},
+    {"question": "How was Grad-CAM used in the study?", "reference_answer": "Grad-CAM generated visual explanations for every prediction.", "expected_document": "breast_ultrasound_thesis.pdf", "expected_pages": [2], "relevant_evidence": "Grad-CAM was used to generate visual explanations"}
+  ]
+}

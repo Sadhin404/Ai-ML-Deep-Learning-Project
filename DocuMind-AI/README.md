@@ -149,21 +149,26 @@ DocuMind-AI/
 
 ## 👨‍💻 Developer
 
-<div align="center">
-<img src="frontend/src/assets/shadhin.jpg" alt="Shadhin Khan" width="170" style="border-radius:16px"/>
-</div>
+<table>
+<tr>
+<td width="220" valign="top">
+<img src="frontend/src/assets/shadhin.jpg" alt="Shadhin Khan" width="200" style="border-radius:16px"/>
+</td>
+<td valign="top">
 
-| | |
-|---|---|
-| **Name** | Shadhin Khan |
-| **Student ID** | 0572310005101003 |
-| **Batch** | 27th (Spring-2023) |
-| **Department** | Computer Science & Engineering |
-| **University** | First Capital University of Bangladesh, Chuadanga |
-| **Supervisor** | Md. Rashed Billah, Lecturer, CSE |
-| **Co-supervisor** | Nurunnahar Tisha, Lecturer, CSE |
+**Shadhin Khan**
+
+- **Student ID:** 0572310005101003
+- **Batch:** 27th (Spring-2023)
+- **Department:** Computer Science & Engineering
+- **University:** First Capital University of Bangladesh, Chuadanga
+- **Supervisor:** Md. Rashed Billah, Lecturer, CSE
+- **Co-supervisor:** Nurunnahar Tisha, Lecturer, CSE
+
+</td>
+</tr>
+</table>
 
 ## 📄 License
-
 MIT — free to use for learning and research. If this project helps you, a ⭐ on the
 repository means a lot.
